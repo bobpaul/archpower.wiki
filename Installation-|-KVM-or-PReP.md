@@ -4,6 +4,12 @@ https://archlinuxpower.org/iso/
 
 Although there are ways to install via USB, we assume you burnt it to a CD/DVD and boot of your optical drive or use the ISO with `-cdrom` on Qemu cmdline or equivalents.
 
+Ensure to chose the correct ISO and kernel for your needs.
+```
+bigendian    => powerpc
+littleendian => powerpc64le
+```
+
 **Create a PPC PReP Boot partition**
 
 It should be **at least 10MiB** in size. Depending on which Grub modules you'd like to generate into the Grub boot image, it may need to be bigger. 32MiB is plenty and you'll likely won't ever need more. (That's similar to what they said about the Apollo Guidance Computer's amount of "RAM" too though).
