@@ -8,7 +8,7 @@ How to use Grub for booting:
 $ pacstrap /mnt/ base linux grub hfsutils
 ```
 
-    * format bootstrap partition (/dev/sda2) from target (no hfsutils on iso yet)
+* format bootstrap partition (/dev/sda2) from target (no hfsutils on iso yet)
 
 
 ```
@@ -17,8 +17,7 @@ $$ hformat /dev/sda2
 $ ^D
 ```
 
-    * mount bootstrap partition (assumed /dev/sda2) to /boot/grub on the target rootfs and configure/install
-
+* mount bootstrap partition (assumed /dev/sda2) to /boot/grub on the target rootfs and configure/install
 
 ```
 $ mkdir /mnt/boot/grub
@@ -35,7 +34,7 @@ This method will execute on KVM but will fail at setting the OF variable boot-de
 
 _Originally posted by @kth5 in [#5 (comment)](https://github.com/kth5/archpower/issues/5#issuecomment-713321912)_
 
-Additional steps needed to fix the issue where OF doesn't recognize grub:
+Additional steps needed to fix and issue where OpenFirmware may not recognize grub, blessing binaries on our bootstrap partition.
 
 ```
 $ hmount /dev/sda2
