@@ -12,7 +12,7 @@ It should be **at least 4MiB**, read **not the default 800KiB size!!** Depending
 
 ![image](https://user-images.githubusercontent.com/1784992/96678365-d7577f80-1371-11eb-8e5f-39cc03722fce.png)
 
-**Install as base using pacstrap**
+**Install base using pacstrap**
 
 Modify the target folder to your needs, we assume `/mnt` here and ad a kernel, grub and hfsutils for good measure.
 
