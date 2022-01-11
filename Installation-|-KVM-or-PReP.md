@@ -28,7 +28,7 @@ Modify the target folder to your needs, we assume `/mnt` here and ad a kernel an
 $ pacstrap /mnt/ base linux grub
 ```
 
-**Install Grub**
+**Configure Grub**
 
 As above, we assume your `PPC PreP Boot` partition is `/dev/vda1`. Once in with `arch-chroot` you'll simply install Grub after generating `/etc/grub/grub.cfg`.
 
