@@ -39,7 +39,7 @@ $ mount /dev/vda3 /mnt
 $ genfstab -U /mnt /mnt/etc/fstab
 $ arch-chroot /mnt
 $$ grub-mkconfig -o /boot/grub/grub.cfg
-# this one will fail if bootstrap is too small (depends on Grub mods included with core.elf)
+# this one will fail if if your PPC PReP Boot partition is too small
 $$ grub-install /dev/vda1
 ```
 
