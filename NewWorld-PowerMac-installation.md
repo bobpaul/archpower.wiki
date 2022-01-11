@@ -32,7 +32,8 @@ $$ grub-install
 
 This method will execute on KVM but will fail at setting the OF variable boot-device properly. No fix known at this time.
 
-_Originally posted by @kth5 in [#5 (comment)](https://github.com/kth5/archpower/issues/5#issuecomment-713321912)_
+
+**Troubleshooting**
 
 Additional steps needed to fix and issue where OpenFirmware may not recognize grub, blessing binaries on our bootstrap partition.
 
