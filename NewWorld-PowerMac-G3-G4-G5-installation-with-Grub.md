@@ -1,3 +1,11 @@
+**Download the powerpc ISO**
+
+https://archlinuxpower.org/iso/
+
+Although there are ways to install via USB, we assume you burnt it to a CD/DVD and boot of your optical drive.
+
+When on a G5, your must boot using the `linux-ppc64` option in Grub.
+
 **Create a bootstrap partition**
 
 It should be **at least 4MiB**, read **not the default 800KiB size!!** Depending on which Grub modules you'd like to generate into the Grub boot image, it may need to be bigger. 32MiB is plenty and you'll likely won't ever need more. (That's similar to what they said about the Apollo Guidance Computer's amount of "RAM" too though).
