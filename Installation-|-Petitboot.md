@@ -1,6 +1,6 @@
 **Generate a grub.cfg**
 
-You really don't have to use Grub itself but installing it to generate a configuration Petitboot (like on Blackbird or Talos II) is convenient.
+You really don't have to use Grub itself but installing it to generate a configuration Petitboot (like on Blackbird or Talos II) can pick up, is convenient.
 
 On the installer we assume `/mnt` has your target filesystem for `/` mounted.
 
