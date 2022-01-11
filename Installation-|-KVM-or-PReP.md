@@ -43,7 +43,7 @@ $ mount /dev/vda2 /mnt
 $ genfstab -U /mnt /mnt/etc/fstab
 $ arch-chroot /mnt
 $$ grub-mkconfig -o /boot/grub/grub.cfg
-# this one will fail if if your PPC PReP Boot partition is too small
+# this one will fail if your PPC PReP Boot partition is too small
 $$ grub-install /dev/vda1
 ```
 
