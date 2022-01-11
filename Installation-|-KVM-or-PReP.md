@@ -2,9 +2,7 @@
 
 https://archlinuxpower.org/iso/
 
-Although there are ways to install via USB, we assume you burnt it to a CD/DVD and boot of your optical drive.
-
-When on a G5, your must boot using the `linux-ppc64` option in Grub from the `powerpc` ISO.
+Although there are ways to install via USB, we assume you burnt it to a CD/DVD and boot of your optical drive or use the ISO with `-cdrom` on Qemu cmdline or equivalents.
 
 **Create a PPC PReP Boot partition**
 
