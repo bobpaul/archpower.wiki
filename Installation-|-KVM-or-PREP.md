@@ -35,7 +35,6 @@ $ pacstrap /mnt/ base linux grub
 As above, we assume your `PPC PreP Boot` partition is `/dev/vda1`. Once in with `arch-chroot` you'll simply install Grub after generating `/etc/grub/grub.cfg`.
 
 ```
-
 $ mount /dev/vda3 /mnt
 $ genfstab -U /mnt /mnt/etc/fstab
 $ arch-chroot /mnt
