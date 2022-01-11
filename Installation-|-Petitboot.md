@@ -4,7 +4,7 @@ You really don't have to use Grub itself but installing it to generate a configu
 
 On the installer we assume `/mnt` has your target filesystem for `/` mounted.
 
-Also ensure your petitboot understands your filesystem. Safe choices are/ may be `ext4` or `btrfs`.
+Also ensure your petitboot understands your filesystem. Safe choices are or rather may be `ext4` or `btrfs`.
 
 ```
 $ arch-chroot /mnt
