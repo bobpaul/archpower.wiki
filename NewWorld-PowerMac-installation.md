@@ -44,4 +44,5 @@ $ hattrib -b :System:Library:CoreServices
 $ humount
 ```
 
-With this I think we have a complete method of installing Arch on both ppc Macs and OpenPOWER systems. I think we need a small wiki to make these steps more friendly, I'll open another issue and I'll work on that.
+
+After you're done with the above, your system should detect the installation and boot Grub.
