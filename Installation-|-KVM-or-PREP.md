@@ -12,13 +12,15 @@ It should be **at least 10MiB**/. Depending on which Grub modules you'd like to 
 
 Use `cfdisk` or any partition tool you like that is able to handle `DOS` partition tables & ensure you **mark the `PPC PReP Boot` partition bootable**. `lsblck` should return something along the following.
 
-> $ lsblk -o NAME,MAJ:MIN,RM,SIZE,RO,TYPE,MOUNTPOINTS,PARTFLAGS,PARTTYPENAME
-> NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS PARTFLAGS PARTTYPENAME
-> sr0     11:0    1 460.1M  0 rom                        
-> vda    254:0    0   128G  0 disk                       
-> |-vda1 254:1    0     9M  0 part             0x80      PPC PReP Boot
-> |-vda2 254:2    0 111.7G  0 part /                     Linux
-> `-vda3 254:3    0  16.2G  0 part [SWAP]                Linux swap / Solaris
+```
+$ lsblk -o NAME,MAJ:MIN,RM,SIZE,RO,TYPE,MOUNTPOINTS,PARTFLAGS,PARTTYPENAME
+NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS PARTFLAGS PARTTYPENAME
+sr0     11:0    1 460.1M  0 rom                        
+vda    254:0    0   128G  0 disk                       
+|-vda1 254:1    0     9M  0 part             0x80      PPC PReP Boot
+|-vda2 254:2    0 111.7G  0 part /                     Linux
+`-vda3 254:3    0  16.2G  0 part [SWAP]                Linux swap / Solaris
+```
 
 **Install as base using pacstrap**
 
