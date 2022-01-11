@@ -1,4 +1,3 @@
-How to use Grub for booting:
 **Create a bootstrap partition**
 
 It should at lest be of 4MiB size. Depending on which Grub modules you'd like to generate into the Grub boot image, it may need to be bigger. 32MiB is plenty and you'll likely won't ever need more. (That's similar to what they said about the Apollo Guidance Computer's amount of "RAM" too though).
