@@ -6,7 +6,7 @@ Although there are ways to install via USB, we assume you burnt it to a CD/DVD a
 
 **Create a PPC PReP Boot partition**
 
-It should be **at least 10MiB**/. Depending on which Grub modules you'd like to generate into the Grub boot image, it may need to be bigger. 32MiB is plenty and you'll likely won't ever need more. (That's similar to what they said about the Apollo Guidance Computer's amount of "RAM" too though).
+It should be **at least 10MiB** in size. Depending on which Grub modules you'd like to generate into the Grub boot image, it may need to be bigger. 32MiB is plenty and you'll likely won't ever need more. (That's similar to what they said about the Apollo Guidance Computer's amount of "RAM" too though).
 
 Use `cfdisk` or any partition tool you like that is able to handle `DOS` partition tables & ensure you **mark the `PPC PReP Boot` partition bootable**. `lsblck` should return something along the following.
 
