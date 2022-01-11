@@ -48,4 +48,4 @@ $ humount
 ```
 
 
-After you're done with the above, your system should detect the installation and boot Grub.
+After you're done with the above, your system should detect the installation and boot Grub. So just configure as normal using the regular [Archlinux Installation Guide](https://wiki.archlinux.org/title/Installation_guide) skipping bootloader specifics.
