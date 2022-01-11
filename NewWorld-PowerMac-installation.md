@@ -1,15 +1,20 @@
 How to use Grub for booting:
-* create a bootstrap partition with at least 4MiB size (better 12MiB to be safe, default 800KiB is too small, even ATA diskspace is cheap)
+**Create a bootstrap partition**
+
+It should at lest be of 4MiB size. Depending on which Grub modules you'd like to generate into the Grub boot image, it may need to be bigger. 32MiB is plenty and you'll likely won't ever need more. (That's similar to what they said about the Apollo Guidance Computer's amount of "RAM" too though).
+
 ![image](https://user-images.githubusercontent.com/1784992/96678365-d7577f80-1371-11eb-8e5f-39cc03722fce.png)
 
-* install as normal (assumed to /mnt)
+**Install as base using pacstrap**
+
+Modify the target folder to your needs, we assume `/mnt` here.
 
 ```
 $ pacstrap /mnt/ base linux grub hfsutils
 ```
+**Format bootstrap partition**
 
-* format bootstrap partition (/dev/sda2) from target (no hfsutils on iso yet)
-
+It should be `/dev/sda2` and you need to do it from the target, if you installer ISO does not have `hfsutils` yet.
 
 ```
 $ arch-chroot /mnt
@@ -17,7 +22,9 @@ $$ hformat /dev/sda2
 $ ^D
 ```
 
-* mount bootstrap partition (assumed /dev/sda2) to /boot/grub on the target rootfs and configure/install
+**Mount bootstrap partition**
+
+Still we assume it's `/dev/sda2` an you need to mount it to `/boot/grub` on the target rootfs, add it to fstab along with the rest of your partitions and install Grub.
 
 ```
 $ mkdir /mnt/boot/grub
@@ -29,9 +36,6 @@ $$ grub-mkconfig -o /boot/grub/grub.cfg
 # this one will fail if bootstrap is too small (depends on Grub mods included with core.elf)
 $$ grub-install 
 ```
-
-This method will execute on KVM but will fail at setting the OF variable boot-device properly. No fix known at this time.
-
 
 **Troubleshooting**
 
