@@ -1,10 +1,8 @@
 How to use Grub for booting:
-
-    * create a bootstrap partition with at least 4MiB size (better 12MiB to be safe, default 800KiB is too small, even ATA diskspace is cheap)
+* create a bootstrap partition with at least 4MiB size (better 12MiB to be safe, default 800KiB is too small, even ATA diskspace is cheap)
       ![image](https://user-images.githubusercontent.com/1784992/96678365-d7577f80-1371-11eb-8e5f-39cc03722fce.png)
 
-    * install as normal (assumed to /mnt)
-
+* install as normal (assumed to /mnt)
 
 ```
 $ pacstrap /mnt/ base linux grub hfsutils
