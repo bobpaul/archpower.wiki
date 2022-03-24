@@ -5,6 +5,7 @@ If you are one the unfortunate souls that has a machine that cannot start Grub (
 To do this boot into OpenFirmware via **Command + Option + O + F**.
 
 Then simply manually load the yaboot binary:
+
 `boot cd:,\boot\yaboot`
 
 This works from installer version _**2022.03.24**_ and later.
