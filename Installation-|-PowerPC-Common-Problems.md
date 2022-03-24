@@ -20,5 +20,5 @@ If you are seeing a message such as:
 
 and then are dropped to a shell the following may help until this bug has been squashed (CD/DVD only issue).
 
-<pre>udevadm trigger
-^-D</pre>
+<pre>$ udevadm trigger
+$ ^-D</pre>
