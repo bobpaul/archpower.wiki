@@ -7,4 +7,4 @@ To do this boot into OpenFirmware via **Option + Apple + O + F**.
 Then simply manually load the yaboot binary:
 `boot cd:,\boot\yaboot`
 
-This works from 
+This works from installer version _**2022.03.24**_ and later.
