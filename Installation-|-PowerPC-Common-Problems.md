@@ -10,4 +10,4 @@ Then simply manually load the yaboot binary:
 
 This works from installer version _**2022.03.24**_ and later.
 
-While this may fix your issue of booting, Yaboot is old and barely maintained. Move to GRUB at your earliest convenience.
+While this may fix your immediate issues with booting, Yaboot is obsolete and barely maintained. Move to GRUB at your earliest convenience.
