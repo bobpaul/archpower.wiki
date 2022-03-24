@@ -1,6 +1,6 @@
 ## Grub does not start or otherwise disables my installer
 
-If you are one the unfortunate souls that has a machine that cannot start Grub (likely a machine pre-G4 with low memory category) and the installer doesn't boot or some other issue happens that cannot be pinned on anything else othrwise you may want to **try using Yaboot**.
+If you are one of the unfortunate souls that has a machine that cannot start Grub (likely a machine pre-G4 with low memory category) and the installer doesn't boot or some other issue happens that cannot be pinned on anything else othrwise you may want to **try using Yaboot**.
 
 To do this boot into OpenFirmware via **Command + Option + O + F**.
 
