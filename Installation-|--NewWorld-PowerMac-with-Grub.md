@@ -49,6 +49,7 @@ $$ grub-install
 Additional steps needed to fix and issue where OpenFirmware may not recognize grub, blessing binaries on our bootstrap partition.
 
 ```
+$ umount /dev/sda2
 $ hmount /dev/sda2
 $ hattrib -t tbxi :grub
 $ hattrib -b :
