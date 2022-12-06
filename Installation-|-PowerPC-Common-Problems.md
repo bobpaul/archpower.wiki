@@ -29,6 +29,10 @@ This is likely due to firmware issues of your GPU. If you cannot otherwise acces
 
 <pre>nouveau.modeset=0 radeon.modeset=0 radeon.blacklist=1</pre>
 
+Then investigate demsg of the failed boot using journalctl to look for possible causes:
+
+<pre>journalctl -k -b -1</pre>
+
 ## I'm using a DVI to HDMI cable and resolution is out of range
 
 Try the following kernel cmdline for a pretty standard low-res 800x600 at 60hz:
