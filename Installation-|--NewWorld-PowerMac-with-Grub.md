@@ -21,12 +21,10 @@ $ pacstrap /mnt/ base linux{,-g4} grub hfsutils
 ```
 **Format bootstrap partition**
 
-It should be `/dev/sda2` and you need to do it from the target, if you installer ISO does not have `hfsutils` yet.
+We assume it's the first partition (after the Apple partition map) thus /dev/sda2:
 
 ```
-$ arch-chroot /mnt
-$$ hformat /dev/sda2
-$ ^D
+$ hformat /dev/sda2
 ```
 
 **Mount bootstrap partition**
