@@ -50,8 +50,8 @@ Additional steps needed to fix and issue where OpenFirmware may not recognize gr
 
 ```
 $ hmount /dev/sda2
-$ hattrib -t tbxi -c UNIX :System:Library:CoreServices:BootX
-$ hattrib -b :System:Library:CoreServices
+$ hattrib -t tbxi :grub
+$ hattrib -b :
 $ humount
 ```
 
