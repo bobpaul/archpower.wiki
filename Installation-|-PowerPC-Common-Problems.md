@@ -22,3 +22,15 @@ and then are dropped to a shell the following may help until this bug has been s
 
 <pre>$ udevadm trigger
 $ ^-D</pre>
+
+## I can see Grub/Yaboot and systemd starting but then it switches my display off
+
+This is likely due to firmware issues of your GPU. If you cannot otherwise access your system remotely via SSH for instance you can try the following kernel cmdlines:
+
+<pre>nouveau.modeset=0 radeon.modeset=0 radeon.blacklist=1</pre>
+
+## I'm using a DVI to HDMI cable and resolution is out of range
+
+Try the following kernel cmdline for a pretty standard low-res 800x600 at 60hz:
+
+<pre>video=800x600@60</pre>
