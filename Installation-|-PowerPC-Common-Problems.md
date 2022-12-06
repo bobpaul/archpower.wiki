@@ -40,3 +40,12 @@ If you can see Grub, try the following kernel cmdline for a pretty standard low-
 <pre>video=800x600@60</pre>
 
 If even OpenFirmware doesn't display, insert a MacOS Installer or Reocovery DVD and boot it once. It should set things right. If it keeps resetting to a black screen / out of range mode, check your PRAM battery is carrying a charge.
+
+## I installed yaboot as a bootloader but it won't be detected bootable by OpenFirmware
+
+Ensure `/boot/yaboot.conf` as well as the kernel and initramfs are on a supported filesystem. Safe bets are:
+<pre>hfs
+vfat
+ext2/3/4</pre>
+
+`btrfs` is *not supported*. You need a seperate partition for `/boot` using a supported filesystem in this case.
