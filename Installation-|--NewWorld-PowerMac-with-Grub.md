@@ -21,7 +21,7 @@ $ pacstrap /mnt/ base linux{,-g4} grub hfsutils
 ```
 **Format bootstrap partition**
 
-We assume it's the first partition (after the Apple partition map) thus /dev/sda2:
+We assume it's the first partition (after the Apple partition map) thus `/dev/sda2`:
 
 ```
 $ hformat /dev/sda2
