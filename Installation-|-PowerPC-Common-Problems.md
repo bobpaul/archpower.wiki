@@ -35,6 +35,8 @@ Then investigate demsg of the failed boot using journalctl to look for possible 
 
 ## I'm using a DVI to HDMI cable and resolution is out of range
 
-Try the following kernel cmdline for a pretty standard low-res 800x600 at 60hz:
+If you can see Grub, try the following kernel cmdline for a pretty standard low-res 800x600 at 60hz:
 
 <pre>video=800x600@60</pre>
+
+If even OpenFirmware doesn't display, insert a MacOS Installer or Reocovery DVD and boot it once. It should set things right. If it keeps resetting to a black screen / out of range mode, check your PRAM battery is carrying a charge.
