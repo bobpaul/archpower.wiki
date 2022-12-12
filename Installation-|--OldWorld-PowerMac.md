@@ -11,3 +11,6 @@ If you have enough RAM available you can just boot the kernel and initramfs from
 
 BootX can be downloaded here:
 https://www.penguinppc.org/historical/benh/
+
+Alternatives to BootX:
+https://www.penguinppc.org/bootloaders/
