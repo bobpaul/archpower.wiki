@@ -8,3 +8,6 @@ You will need a Apple System installed that can run BootX. Outlined here:
 https://wiki.linuxquestions.org/wiki/Linux_PPC_on_oldworld_macs
 
 If you have enough RAM available you can just boot the kernel and initramfs from the CD via BootX and try your luck.
+
+BootX can be downloaded here:
+https://www.penguinppc.org/historical/benh/
