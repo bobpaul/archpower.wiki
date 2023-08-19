@@ -12,7 +12,7 @@ $ mkdir /boot/grub
 $ grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
-After you have the the file in place, petitboot will pick it up an display the bootoptiosn within.
+After you have the the file in place, petitboot will pick it up an display the bootoptions within.
 
 
 **Continuation**
