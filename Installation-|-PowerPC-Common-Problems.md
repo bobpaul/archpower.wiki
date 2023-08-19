@@ -33,13 +33,25 @@ Then investigate demsg of the failed boot using journalctl to look for possible 
 
 <pre>journalctl -k -b -1</pre>
 
-## I'm using a DVI to HDMI cable and resolution is out of range
+## I'm using a DVI to HDMI adapter/cable and resolution is out of range
 
 If you can see Grub, try the following kernel cmdline for a pretty standard low-res 800x600 at 60hz:
 
 <pre>video=800x600@60</pre>
 
 If even OpenFirmware doesn't display, insert a MacOS Installer or Reocovery DVD and boot it once. It should set things right. If it keeps resetting to a black screen / out of range mode, check your PRAM battery is carrying a charge.
+
+## I'm X GPU and it seems to switch to the wrong output
+
+For example, it can happen on a G5 with a Gforce 6600LE that nouveau switches over to a phantom output, such as `TV-1`.
+
+In `dmesg` this looks something like this:
+<pre>Feb 20 21:27:25 archpower kernel: nouveau 0000:0a:00.0: DRM: Setting dpms mode 3 on TV encoder (output 4)</pre>
+
+You should disable the ports in question and/or force a particular port like in the following example:
+<pre>video=TV-1:D video=TV-2:D video=DVI-I-2:D video=DVI-I-1:1920x1080@60</pre>
+
+The above disables TV output 1 and 2 as well as `DVI-I-2`, then sets a forced resolution on `DVI-I-2`.
 
 ## I installed yaboot as a bootloader but it won't be detected bootable by OpenFirmware
 
