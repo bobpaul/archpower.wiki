@@ -51,7 +51,7 @@ In `dmesg` this looks something like this:
 You should disable the ports in question and/or force a particular port like in the following example:
 <pre>video=TV-1:D video=TV-2:D video=DVI-I-2:D video=DVI-I-1:1920x1080@60</pre>
 
-The above disables TV output 1 and 2 as well as `DVI-I-2`, then sets a forced resolution on `DVI-I-2`.
+The above disables TV output 1 and 2 as well as `DVI-I-2`, then sets a forced resolution on `DVI-I-1`.
 
 ## I installed yaboot as a bootloader but it won't be detected bootable by OpenFirmware
 
