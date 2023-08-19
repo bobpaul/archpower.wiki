@@ -41,7 +41,7 @@ If you can see Grub, try the following kernel cmdline for a pretty standard low-
 
 If even OpenFirmware doesn't display, insert a MacOS Installer or Reocovery DVD and boot it once. It should set things right. If it keeps resetting to a black screen / out of range mode, check your PRAM battery is carrying a charge.
 
-## I'm using <some GPU> and it seems to switch to the wrong output
+## My GPU seems to switch to the wrong output
 
 For example, it can happen on a G5 with a Gforce 6600LE that nouveau switches over to a phantom output, such as `TV-1`.
 
