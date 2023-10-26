@@ -16,6 +16,8 @@ It should be **at least 4MiB**, read **not the default 800KiB size!!** Depending
 
 Modify the target folder to your needs, we assume `/mnt` here and add kernels, grub and hfsutils for good measure.
 
+If on a 64bit machine such as a G5 or POWER6, consider installing `linux-ppc64` for the kernel.
+
 ```
 $ pacstrap /mnt/ base linux{,-g4} grub hfsutils
 ```
