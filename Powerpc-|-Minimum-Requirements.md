@@ -8,4 +8,4 @@
 
 [1] There are limitations since some packages have altivec enabled and thus will not function
 
-[2] The installer will boot but you may need to create swap before doing anything else
+[2] The installer will probably boot with less than that but you may need to create swap before doing anything else
