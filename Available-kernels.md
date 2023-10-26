@@ -3,7 +3,7 @@ There are varous kernels provided by `base` or `any` depending on your specific 
 | Package | Host | Description |
 |---------|------|-------------|
 |linux|powerpc64le|Generic Linux (64K page size)|
-|linux|powerpc|Generic Linux (PowerPC 604+)|
+|linux|powerpc|Generic Linux (PowerPC 604 or higher)|
 |linux-4k|powerpc64le|Generic Linux (4K page size)|
 |linux-g4|powerpc|G4 optimized (PowerPC 74xx or higher / needs Altivec)
 |linux-ppc64|any (powerpc & powerpc64)|64bit BE kernel for G5, POWER4 and higher [1]|
