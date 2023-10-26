@@ -1,0 +1,10 @@
+There are varous kernels provided by `base` or `any` depending on your specific host architecture. The following table describes them:
+
+| Package | Host | Description |
+|---------|------|-------------|
+|linux|powerpc64le|Generic Linux (64K page size)|
+|linux|powerpc|Generic Linux (PowerPC 604+)|
+|linux-4k|powerpc64le|Generic Linux (4K page size)|
+|linux-ppc64|any (powerpc & powerpc64)|64bit BE kernel for G5 POWER4+ [1]|
+|linux-lts|powerpc, powerpc64le|LTS Kernel|
+|linux-visionfive2|riscv64|Kernel specific to Starfive's VisionFive V2 SBC|
