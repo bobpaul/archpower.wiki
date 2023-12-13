@@ -15,5 +15,7 @@ Some packages aren't supported on some ISAs and thus can't be packaged. If you f
 Popular examples:
 
 `firefox`
+
 `nodejs`
+
 `chromium` (and derived projects)
