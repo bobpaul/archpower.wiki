@@ -1,6 +1,17 @@
 # Why does an architecture independent `any` package have broken dependencies?
 
-For ArchPOWER `any` (architecture independent) packages are hosting separately so all 4 supported ISAs may utilize them, it's an efficiency thing. On the other hand, this may cause issues should any of those packages depend on a architecture specific binary package which isn't available for your ISA.
+For ArchPOWER `any` (architecture independent) packages are hosted separately so all 4 supported ISAs may utilize them, it's an efficiency thing.
+
+As per `pacman.conf` it looks like this:
+```
+[base-any]
+Server = https://repo.archlinuxpower.org/base/any
+
+[base]
+Server = https://repo.archlinuxpower.org/base/$arch
+```
+
+By design, this may cause issues should any of those packages depend on a architecture specific binary package which isn't available for your ISA and failures should be examined per case.
 
 Example:
 
