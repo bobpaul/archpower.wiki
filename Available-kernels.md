@@ -10,6 +10,6 @@ There are varous kernels provided by `base` or `any` depending on your specific 
 |linux-lts|powerpc, powerpc64le|LTS Kernel|
 |linux-visionfive2|riscv64|Kernel specific to Starfive's VisionFive V2 SBC|
 
-[1] POWER is dual-endian and for POWER<=8 use the `powerpc64` port.
+[1] POWER is dual-endian and we optimize `powerpc64le` for POWER9 or higher. For POWER<=8 use the `powerpc64` port.
 
 [2] This is provided in `any` and could be installed on any architecture. This is to enable a 32bit `powerpc` userland on a 64bit machine such as a G5.
