@@ -1,6 +1,6 @@
 There are varous kernels provided by `base` or `any` depending on your specific host architecture. The following table describes them:
 
-| Package | Host | Description |
+| Package | Port | Description |
 |---------|------|-------------|
 |linux|powerpc64le|Generic Linux (POWER9 or higher / 64K page size) [1]|
 |linux|powerpc|Generic Linux (PowerPC 604 or higher)|
