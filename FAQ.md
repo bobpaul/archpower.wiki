@@ -1,3 +1,15 @@
+# Why is package `x` not available for `myisa` but another for ArchPOWER?
+
+Some packages aren't supported on some ISAs and thus can't be packaged. If you feel up for it, provide issues and patches to the respective projects and help them out!
+
+Popular examples:
+
+`firefox`
+
+`nodejs`
+
+`chromium` (and derived projects)
+
 # Why does an architecture independent `any` package have broken dependencies?
 
 For ArchPOWER `any` (architecture independent) packages are hosted separately so all 4 supported ISAs may utilize them, it's an efficiency thing.
@@ -18,15 +30,3 @@ Example:
 `vimb` -> `qt5-webengine`
 
 `vimb` is theoretically installable but `qt5-webengine` is not avaiable on anything but `powerpc64le` due to the non-portable nature of its code. This is a natural downside of vendors not developing with portability in mind.
-
-# Why is package `x` not available for `myisa` but another for ArchPOWER?
-
-Some packages aren't supported on some ISAs and thus can't be packaged. If you feel up for it, provide issues and patches to the respective projects and help them out!
-
-Popular examples:
-
-`firefox`
-
-`nodejs`
-
-`chromium` (and derived projects)
