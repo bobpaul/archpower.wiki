@@ -8,7 +8,7 @@ There are varous kernels provided by `base` or `any` depending on your specific 
 |linux-g4|powerpc|G4 optimized (PowerPC 74xx or higher / needs Altivec)
 |linux-ppc64|any (powerpc & powerpc64)|64bit BE kernel for G5, POWER5 and higher [2]|
 |linux-lts|powerpc, powerpc64le|LTS Kernel|
-|linux-sophgo|riscv64|Kernel specific to Milk-V's Pioneer board|
+|linux-sophgo|riscv64|Kernel specific to Milk-V's Pioneer board (potentially others in the future)|
 |linux-visionfive|riscv64|Kernel specific to Starfive's VisionFive V1 SBC|
 |linux-visionfive2|riscv64|Kernel specific to Starfive's VisionFive V2 SBC|
 
