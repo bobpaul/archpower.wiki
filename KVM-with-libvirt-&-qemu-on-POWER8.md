@@ -9,7 +9,9 @@ Below short guides have been written with running ArchPOWER on a dual socket IBM
 
 ### Disable SMT & define CPU topology
 `qemu-system-ppc64{,le}` will refuse to function with `-enable-kvm` should you leave SMT enabled. It can be switched off like so:
-`ppc64_cpu --smt=off`
+```
+ppc64_cpu --smt=off
+```
 
 You can utilize SMT inside a VM again by defining the CPU topology explicity like so in XML:
 ```
