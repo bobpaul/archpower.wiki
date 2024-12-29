@@ -16,7 +16,7 @@ Should you run PowerKVM, switch to Opal first. This will disbale the built-in hy
 ppc64_cpu --smt=off
 ```
 
-You can utilize SMT inside a VM again by defining the CPU topology explicity like so in XML:
+This of course is a shame but you can utilize SMT inside a VM again, by defining the CPU topology explicity like so in XML:
 ```
   <cpu mode='custom' match='exact' check='none'>
     <model fallback='forbid'>POWER8</model>
