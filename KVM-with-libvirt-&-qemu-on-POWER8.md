@@ -22,7 +22,7 @@ This of course is a shame but you can utilize SMT inside a VM again, by defining
     <model fallback='forbid'>POWER8</model>
     <topology sockets='1' dies='1' clusters='1' cores='1' threads='8'/>
   </cpu>
-    <vcpu placement='static'>8</vcpu>
+  <vcpu placement='static'>8</vcpu>
   <cputune>
     <vcpupin vcpu='0' cpuset='0'/>
     <vcpupin vcpu='1' cpuset='0'/>
