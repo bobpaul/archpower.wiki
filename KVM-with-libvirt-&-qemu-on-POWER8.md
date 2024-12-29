@@ -7,6 +7,9 @@ Hosting KVM guests is by and large the same as you'd see it done on x86_64, howe
 
 Below short guides have been written with running ArchPOWER on a dual socket (POWER8E / SMT8) IBM S822L, `linux-6.12`, `qemu-9.2.0` as well as `libvirt-10.9.0` in mind. Your mileage may vary with different combinations of the above.
 
+### Run Opal not PowerKVM firmware
+Should you run PowerKVM, switch to Opal first. This will disbale the built-in hypervisor which you cannot run regular KVM on. However, you can now also not run any LPAR anymore.
+
 ### Disable SMT & define CPU topology
 `qemu-system-ppc64{,le}` will refuse to function with `-enable-kvm` should you leave SMT enabled. It can be switched off like so:
 ```
