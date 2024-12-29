@@ -31,7 +31,12 @@ You can utilize SMT inside a VM again by defining the CPU topology explicity lik
     <vcpupin vcpu='7' cpuset='0'/>
   </cputune>
 ```
-It is vital that you pin all `vCPU` to the respective core of your host's CPU.
+It is vital that you pin all `vCPU` to the respective core of your host's CPU. In this example we use core `0`. After disabling SMT you can identify the usable cores by looking at the remaining `On-line CPU(s) list` in the output of `lscpu`:
+```
+[user@archpower ~]$ lscpu | grep 'On-line CPU'
+On-line CPU(s) list:                  0,8,16,24,32,40,48,56,64,72,80,88,96,104,112,120,128,136,144,152
+```
+
 
 ### Varying page sizes
 
