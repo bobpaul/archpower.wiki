@@ -5,7 +5,7 @@ KVM in this context is not to be confused with PowerKVM or any of IBM's other vi
 
 Hosting KVM guests is by and large the same as you'd see it done on x86_64, however there are a few prerequisites as well as quirks you'll have to manuallly apply depending on your particular system.
 
-Below short guides have been written with running ArchPOWER on a dual socket IBM S822L, `linux-6.12`, `qemu-9.2.0` as well as `libvirt-10.9.0` in mind. Your mileage may vary with different combinations of the above.
+Below short guides have been written with running ArchPOWER on a dual socket (POWER8E / SMT8) IBM S822L, `linux-6.12`, `qemu-9.2.0` as well as `libvirt-10.9.0` in mind. Your mileage may vary with different combinations of the above.
 
 ### Disable SMT & define CPU topology
 `qemu-system-ppc64{,le}` will refuse to function with `-enable-kvm` should you leave SMT enabled. It can be switched off like so:
