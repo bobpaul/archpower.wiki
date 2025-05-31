@@ -10,6 +10,8 @@ It should be **at least 4MiB**, read **not the default 800KiB size!!** Depending
 
 ![image](https://user-images.githubusercontent.com/1784992/96678365-d7577f80-1371-11eb-8e5f-39cc03722fce.png)
 
+Consider creating a swap partition or file of course. The partition type just shouldn't be `Apple_Bootstrap` but otherwise won't matter.
+
 **Install base using pacstrap**
 
 Modify the target folder to your needs, we assume `/mnt` here and add kernels, grub and hfsutils for good measure.
