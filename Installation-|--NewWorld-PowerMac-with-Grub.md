@@ -35,7 +35,7 @@ Still we assume it's `/dev/sda2` an you need to mount it to `/boot/grub` on the 
 $ mkdir /mnt/boot/grub
 $ mount /dev/sda2 /mnt/boot/grub
 # bootstrap partition should always get mounted to /boot/grub so grub hooks may work properly
-$ genfstab -U /mnt /mnt/etc/fstab
+$ genfstab -U /mnt > /mnt/etc/fstab
 $ arch-chroot /mnt
 $$ grub-mkconfig -o /boot/grub/grub.cfg
 # this one will fail if bootstrap is too small (depends on Grub mods included with core.elf)
