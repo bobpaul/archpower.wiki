@@ -8,7 +8,82 @@ Although there are ways to install via USB, we assume you burnt it to a CD/DVD a
 
 It should be **at least 4MiB**, read **not the default 800KiB size!!** Depending on which Grub modules you'd like to generate into the Grub boot image, it may need to be bigger. 32MiB is plenty and you'll likely won't ever need more. (That's similar to what they said about the Apollo Guidance Computer's amount of "RAM" too though).
 
-![image](https://user-images.githubusercontent.com/1784992/96678365-d7577f80-1371-11eb-8e5f-39cc03722fce.png)
+```
+[root@archiso ~]# mac-fdisk /dev/sda
+/dev/sda
+Command (? for help): i
+size of 'device' is 33554432 blocks:
+new size of 'device' is 33554432 blocks
+Command (? for help): p
+/dev/sda
+        #                    type name                 length   base     ( size )  system
+/dev/sda1     Apple_partition_map Apple                    63 @ 1        ( 31.5k)  Partition map
+/dev/sda2              Apple_Free Extra              33554368 @ 64       ( 16.0G)  Free space
+
+Block size=512, Number of Blocks=33554432
+DeviceType=0x0, DeviceId=0x0
+
+Command (? for help): C
+First block: 64
+Length (in blocks, kB (k), MB (M) or GB (G)): 12M
+Name of partition: bootstrap
+Type of partition: Apple_Bootstrap
+Command (? for help): p
+/dev/sda
+        #                    type name                 length   base     ( size )  system
+/dev/sda1     Apple_partition_map Apple                    63 @ 1        ( 31.5k)  Partition map
+/dev/sda2         Apple_Bootstrap bootstrap             24576 @ 64       ( 12.0M)  NewWorld bootblock
+/dev/sda3              Apple_Free Extra              33529792 @ 24640    ( 16.0G)  Free space
+
+Block size=512, Number of Blocks=33554432
+DeviceType=0x0, DeviceId=0x0
+
+Command (? for help): c
+First block: 24640
+Length (in blocks, kB (k), MB (M) or GB (G)): 15G
+Name of partition: root
+Command (? for help): p
+/dev/sda
+        #                    type name                 length   base     ( size )  system
+/dev/sda1     Apple_partition_map Apple                    63 @ 1        ( 31.5k)  Partition map
+/dev/sda2         Apple_Bootstrap bootstrap             24576 @ 64       ( 12.0M)  NewWorld bootblock
+/dev/sda3         Apple_UNIX_SVR2 root               31457280 @ 24640    ( 15.0G)  Linux native
+/dev/sda4              Apple_Free Extra               2072512 @ 31481920 (1012.0M)  Free space
+
+Block size=512, Number of Blocks=33554432
+DeviceType=0x0, DeviceId=0x0
+
+Command (? for help): c
+First block: 31481920
+Length (in blocks, kB (k), MB (M) or GB (G)): 2072512
+Name of partition: swap
+Command (? for help): p
+/dev/sda
+        #                    type name                 length   base     ( size )  system
+/dev/sda1     Apple_partition_map Apple                    63 @ 1        ( 31.5k)  Partition map
+/dev/sda2         Apple_Bootstrap bootstrap             24576 @ 64       ( 12.0M)  NewWorld bootblock
+/dev/sda3         Apple_UNIX_SVR2 root               31457280 @ 24640    ( 15.0G)  Linux native
+/dev/sda4         Apple_UNIX_SVR2 swap                2072512 @ 31481920 (1012.0M)  Linux swap
+
+Block size=512, Number of Blocks=33554432
+DeviceType=0x0, DeviceId=0x0
+
+Command (? for help): w
+IMPORTANT: You are about to write a changed partition map to disk.
+For any partition you changed the start or size of, writing out
+the map causes all data on that partition to be LOST FOREVER.
+Make sure you have a backup of any data on such partitions you
+want to keep before answering 'yes' to the question below!
+
+Write partition map? [n/y]: y
+The partition map has been saved successfully!
+
+Syncing disks.
+
+Partition map written to disk. If any partitions on this disk
+were still in use by the system (see messages above), you will need
+to reboot in order to utilize the new partition map.
+```
 
 Consider creating a swap partition or file of course. The partition type just shouldn't be `Apple_Bootstrap` but otherwise won't matter.
 
