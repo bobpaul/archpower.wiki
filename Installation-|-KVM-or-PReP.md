@@ -7,12 +7,12 @@ Although there are ways to install via USB, we assume you burnt it to a CD/DVD a
 Ensure to chose the correct ISO and kernel for your needs.
 ```
 bigendian    => powerpc
-littleendian => powerpc64le
+little-endian => powerpc64le
 ```
 
 **Create a PPC PReP Boot partition**
 
-It should be **at least 4MiB** in size. Depending on which Grub modules you'd like to generate into the Grub boot image, it may need to be bigger. 32MiB is plenty and you'll likely won't ever need more. (That's similar to what they said about the Apollo Guidance Computer's amount of "RAM" too though).
+It should be **at least 12MiB** in size. Depending on which Grub modules you'd like to generate into the Grub boot image, it may need to be bigger. 32MiB is plenty and you'll likely won't ever need more. (That's similar to what they said about the Apollo Guidance Computer's amount of "RAM" too though).
 
 Use `cfdisk` or any partition tool you like that is able to handle `DOS` partition tables & ensure you **mark the `PPC PReP Boot` partition bootable**. `lsblck` should return something along the following.
 
@@ -40,7 +40,7 @@ As above, we assume your `PPC PreP Boot` partition is `/dev/vda1`. Once in with 
 
 ```
 $ mount /dev/vda2 /mnt
-$ genfstab -U /mnt /mnt/etc/fstab
+$ genfstab -U /mnt > /mnt/etc/fstab
 $ arch-chroot /mnt
 $$ grub-mkconfig -o /boot/grub/grub.cfg
 # this one will fail if your PPC PReP Boot partition is too small
